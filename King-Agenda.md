@@ -18,5 +18,4 @@ As contas de usuários serão divididas entre Cliente e Salão cada um com seus 
 * Controle de fluxo de caixa;
 * Campo “cadeira” vinculado outra conta ao salão, caso tenha mais de um cabelereiro trabalhando no salão, podendo assim esse usuário gerenciar diretamente os horários marcados com ele;
 * Relatórios com análise de lucro mensal, movimentação do salão (baseado no número de agendamentos);
-
-
+***
