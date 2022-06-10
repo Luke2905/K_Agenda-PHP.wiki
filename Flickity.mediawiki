@@ -1,0 +1,137 @@
+/*! Flickity v2.3.0
+https://flickity.metafizzy.co
+---------------------------------------------- */
+
+. habilitado para flickity {
+    posição : relativa;
+  }
+  
+  . habilitado para flickity : focus { contorno : nenhum; }
+  
+  . flickity-viewport {
+    estouro : oculto;
+    posição : relativa;
+    altura :  100 % ;
+  }
+  
+  . controle deslizante de movimento {
+    posição : absoluta;
+    largura :  100 % ;
+    altura :  100 % ;
+  }
+  
+  /* arrastável */
+  
+  . habilitado para flickity . é arrastável {
+    -webkit-tap-highlight-color : transparente;
+    -webkit-user-select : nenhum;
+       -moz-user-select : nenhum;
+        -ms-user-select : nenhum;
+            user-select : nenhum;
+  }
+  
+  . habilitado para flickity . é arrastável . flickity-viewport {
+    cursor : mover;
+    cursor : -webkit-grab;
+    cursor : agarrar;
+  }
+  
+  . habilitado para flickity . é arrastável . flickity-viewport . é-ponteiro para baixo {
+    cursor : -webkit-agarrando;
+    cursor : agarrando;
+  }
+  
+  /* ---- botão de movimento ---- */
+  
+  . botão de movimento {
+    posição : absoluta;
+    fundo :  hsla ( 0 ,  0 % ,  100 % ,  0,75 );
+    borda : nenhuma;
+    cor :  # 333 ;
+  }
+  
+  . botão flickity : hover {
+    fundo : branco;
+    cursor : ponteiro;
+  }
+  
+  . botão de movimento : foco {
+    contorno : nenhum;
+    box-shadow :  0  0  0  5 px  # 19F ;
+  }
+  
+  . botão de movimento : ativo {
+    opacidade :  0,6 ;
+  }
+  
+  . botão flickity : desabilitado {
+    opacidade :  0,3 ;
+    cursor : automático;
+    /* impede que o botão desabilitado capture o evento do ponteiro para cima. #716 */
+    eventos de ponteiro : nenhum;
+  }
+  
+  . ícone de botão de movimento {
+    preenchimento : cor atual;
+  }
+  
+  /* ---- botões anterior/próximo ---- */
+  
+  . botão flickity-anterior-próximo {
+    topo :  50 % ;
+    largura :  44px ; _
+    altura :  44px ; _
+    raio de borda :  50 % ;
+    /* centraliza verticalmente */
+    transform :  traduzirY ( -50 % );
+  }
+  
+  . flickity-prev-next-button . anterior { esquerda :  10 px ; }
+  . flickity-prev-next-button . próximo { direito :  10 px ; }
+  /* direita para esquerda */
+  . flickity-rtl . flickity-prev-next-button . anterior {
+    esquerda : automático;
+    direita :  10px ; _
+  }
+  . flickity-rtl . flickity-prev-next-button . próximo {
+    direita : automático;
+    esquerda :  10px ; _
+  }
+  
+  . flickity-prev-next-button . ícone de botão de movimento {
+    posição : absoluta;
+    esquerda :  20 % ;
+    topo :  20 % ;
+    largura :  60 % ;
+    altura :  60 % ;
+  }
+  
+  /* ---- pontos da página ---- */
+  
+  . flickity-page-dots {
+    posição : absoluta;
+    largura :  100 % ;
+    inferior :  -25px ; _
+    preenchimento :  0 ;
+    margem :  0 ;
+    estilo de lista : nenhum;
+    text-align : centro;
+    altura da linha :  1 ;
+  }
+  
+  . flickity-rtl . flickity-page-dots { direction : rtl; }
+  
+  . flickity-page-dots . ponto {
+    exibição : bloco em linha;
+    largura :  10px ; _
+    altura :  10px ; _
+    margem :  0  8px ; _
+    fundo :  # 333 ;
+    raio de borda :  50 % ;
+    opacidade :  0,25 ;
+    cursor : ponteiro;
+  }
+  
+  . flickity-page-dots . ponto . está selecionado {
+    opacidade :  1 ;
+  }_``_
